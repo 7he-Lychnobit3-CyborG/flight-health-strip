@@ -34,5 +34,4 @@ With ArduPilot SITL, run `sim_vehicle.py -v ArduCopter --console --map` and the 
 Banners clear themselves 5 s after that item recovers. An alert fires only when an item gets worse than its last alerted level. It re-arms after 5 s of improvement.
 Missing data does not count as recovery. After the link returns, stale-data timers restart (grace period).
 
-AI assistance: Claude (an AI assistant) was used to help write and debug this code.
 Designed and Developed by Subhamoy Paul ([7he-Lychnobit3-CyborG](https://github.com/7he-Lychnobit3-CyborG) ~ GitHub)
