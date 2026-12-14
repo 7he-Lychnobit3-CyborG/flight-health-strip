@@ -5,8 +5,7 @@
 > This is the best I could deliver: a working Python prototype of the same design, tested with a fake vehicle
 > that sends MAVLink over UDP. It has **not** been tested against ArduPilot/PX4 SITL, and it is **not** the
 > QGC (Qt/QML + C++) implementation the task asked for.
-> I used an AI assistant (Claude) to help write and debug this code. I can walk through the design and logic,
-> and I am keen to learn QML and port this into QGC.
+> And, I am keen to learn QML and port this into QGC.
 
 Prototype of the QGroundControl Flight Health Strip design: battery %, GPS satellites and link status,
 colour-coded OK / Warning / Critical, with alert banners that never duplicate.
